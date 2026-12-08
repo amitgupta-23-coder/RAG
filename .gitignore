@@ -1,0 +1,23 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Vector databases
+chroma_db/
+chroma-db/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+notes2.txt
