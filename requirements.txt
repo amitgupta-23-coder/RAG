@@ -5,9 +5,7 @@ langchain-community
 langchain-text-splitters
 
 # LLM Integrations
-langchain-openai
 langchain-groq
-langchain-google-genai
 
 # Embeddings
 langchain-huggingface
@@ -15,7 +13,6 @@ sentence-transformers
 
 # Vector Database
 chromadb
-langchain-chroma
 
 # Document Loading
 pypdf
